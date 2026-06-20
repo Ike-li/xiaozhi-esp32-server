@@ -24,7 +24,7 @@
         <hutool.version>5.8.24</hutool.version>
         <jsoup.version>1.19.1</jsoup.version>
         <knife4j.version>4.6.0</knife4j.version>
-        <shiro.version>2.0.2</shiro.version>
+        <shiro.version>2.2.1</shiro.version>
         <captcha.version>1.6.2</captcha.version>
         <guava.version>33.0.0-jre</guava.version>
         <easyexcel.version>3.3.2</easyexcel.version>
